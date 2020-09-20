@@ -1,9 +1,9 @@
-# Visualize Black Object
+# Visualize Degree of Linear Polarization
 | Intensity | DoLP |
 |:-:|:-:|
 | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20191230/20191230024249.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20191230/20191230024255.png) | 
 
-# Normal Estimation
+# Visualize Angle of Linear Polarization
 | Intensity | AoLP |
 |:-:|:-:|
 | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200102/20200102002922.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200102/20200102002926.png) | 
