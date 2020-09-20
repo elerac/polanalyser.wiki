@@ -12,7 +12,7 @@ Polanalyser can visualize the AoLP image in three ways. The result of the visual
 img_AoLP_cmapped = pa.applyColorToAoLP(img_AoLP)
 ```
 
-## AoLP(Hue)+DoLP(Saturation)
+## AoLP(Hue) + DoLP(Saturation)
 
 | AoLP(Hue)+DoLP(Saturation) Image | Color Map |
 |:-:|:-:|
@@ -20,7 +20,7 @@ img_AoLP_cmapped = pa.applyColorToAoLP(img_AoLP)
 ```python
 img_AoLP_cmapped = pa.applyColorToAoLP(img_AoLP, saturation=img_DoLP)
 ```
-## AoLP(Hue)+DoLP(Value)
+## AoLP(Hue) + DoLP(Value)
 
 | AoLP(Hue)+DoLP(Value) Image | Color Map |
 |:-:|:-:|
