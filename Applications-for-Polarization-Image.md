@@ -23,7 +23,7 @@
 |:-:|:-:|:-:|
 | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200104/20200104182500.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200104/20200104182506.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200104/20200104182509.png) |
 
-## Emphasis on Specular Component
+# Emphasis on Specular Component
 [![](http://img.youtube.com/vi/n6TX_-ksTIM/0.jpg)](http://www.youtube.com/watch?v=n6TX_-ksTIM "")
 
 Click to play the video.
