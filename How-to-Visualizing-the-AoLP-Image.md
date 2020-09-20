@@ -1,5 +1,6 @@
 When visualizing the AoLP image, it is often used to map them to the Hue of HSV color space. In this case, the DoLP image may be used at the same time; it is brighter when it corresponds to Saturation and darker when it corresponds to Value. This makes it easier to recognize the polarization state because the highly polarized areas are colored.
-The program can visualize AoLP Image in three ways. The result of the visualization and the corresponding color maps are shown below.
+
+Polanalyser can visualize the AoLP image in three ways. The result of the visualization and the corresponding color maps are shown below. The color map corresponds to AoLP for rotation angle and DoLP for radius.
 
 ## AoLP only case
 
