@@ -1,24 +1,24 @@
-## Visualize Black Object
+# Visualize Black Object
 | Intensity | DoLP |
 |:-:|:-:|
 | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20191230/20191230024249.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20191230/20191230024255.png) | 
 
-## Normal Estimation
+# Normal Estimation
 | Intensity | AoLP |
 |:-:|:-:|
 | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200102/20200102002922.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200102/20200102002926.png) | 
 
-## Stress Inspection
+# Stress Inspection
 | Intensity | AoLP+DoLP |
 |:-:|:-:|
 | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20191230/20191230232634.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20191230/20191230232640.png) |
 
-## Remove Reflection from Water 
+# Remove Reflection from Water 
 | Intensity | Imin |
 |:-:|:-:|
 | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200103/20200103180050.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200103/20200103180053.png) |
 
-## Decomposition of Diffuse and Specular Reflections
+# Decomposition of Diffuse and Specular Reflections
 | Intensity | Diffuse | Specular |
 |:-:|:-:|:-:|
 | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200104/20200104182500.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200104/20200104182506.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20200104/20200104182509.png) |
