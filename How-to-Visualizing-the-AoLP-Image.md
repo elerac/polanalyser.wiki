@@ -2,7 +2,7 @@ When visualizing the AoLP image, it is often used to map them to the Hue of HSV 
 
 Polanalyser can visualize the AoLP image in three ways. The result of the visualization and the corresponding color maps are shown below. The color map corresponds to AoLP for rotation angle and DoLP for radius.
 
-## AoLP only case
+## AoLP(Hue)
 
 | AoLP(Hue) Image | Color Map |
 |:-:|:-:|
@@ -12,7 +12,7 @@ Polanalyser can visualize the AoLP image in three ways. The result of the visual
 img_AoLP_cmapped = pa.applyColorToAoLP(img_AoLP)
 ```
 
-## DoLP as Saturation case
+## AoLP(Hue)+DoLP(Saturation)
 
 | AoLP(Hue)+DoLP(Saturation) Image | Color Map |
 |:-:|:-:|
@@ -20,7 +20,7 @@ img_AoLP_cmapped = pa.applyColorToAoLP(img_AoLP)
 ```python
 img_AoLP_cmapped = pa.applyColorToAoLP(img_AoLP, saturation=img_DoLP)
 ```
-## DoLP as Value case
+## AoLP(Hue)+DoLP(Value)
 
 | AoLP(Hue)+DoLP(Value) Image | Color Map |
 |:-:|:-:|
