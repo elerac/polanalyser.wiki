@@ -11,7 +11,7 @@
 # Stress Inspection
 | Intensity | AoLP+DoLP |
 |:-:|:-:|
-| ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20191230/20191230232634.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20191230/20191230232640.png) |
+| ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20191230/20191230232634.png) | ![](https://cdn-ak.f.st-hatena.com/images/fotolife/r/raccoon15/20210413/20210413215909.png) |
 
 # Remove Reflection from Water 
 | Intensity | Imin |
