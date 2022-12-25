@@ -10,7 +10,7 @@ Try it with Polanalyser:
 
 | AoLP(Hue) Image | Color Map |
 |:-:|:-:|
-|![](https://raw.githubusercontent.com/elerac/polanalyser/main/documents/dragon_IMX250MZR_AoLP.jpg)|![](https://raw.githubusercontent.com/elerac/polanalyser/main/documents/AoLP_wheel.jpg)|
+|![](https://raw.githubusercontent.com/elerac/polanalyser/main/documents/dragon_IMX250MZR_AoLP.jpg)|![](https://github.com/elerac/polanalyser/blob/main/documents/AoLP_wheel_light.svg)|
 
 ```python
 img_AoLP_cmapped = pa.applyColorToAoLP(img_AoLP)
@@ -20,7 +20,7 @@ img_AoLP_cmapped = pa.applyColorToAoLP(img_AoLP)
 
 | AoLP(Hue)+DoLP(Saturation) Image | Color Map |
 |:-:|:-:|
-|![](https://raw.githubusercontent.com/elerac/polanalyser/main/documents/dragon_IMX250MZR_AoLP_saturation.jpg)|![](https://raw.githubusercontent.com/elerac/polanalyser/main/documents/AoLP_wheel_saturation.jpg)|
+|![](https://raw.githubusercontent.com/elerac/polanalyser/main/documents/dragon_IMX250MZR_AoLP_saturation.jpg)|![](https://github.com/elerac/polanalyser/blob/main/documents/AoLP_wheel_saturation_light.svg)|
 ```python
 img_AoLP_cmapped = pa.applyColorToAoLP(img_AoLP, saturation=img_DoLP)
 ```
@@ -28,7 +28,7 @@ img_AoLP_cmapped = pa.applyColorToAoLP(img_AoLP, saturation=img_DoLP)
 
 | AoLP(Hue)+DoLP(Value) Image | Color Map |
 |:-:|:-:|
-|![](https://raw.githubusercontent.com/elerac/polanalyser/main/documents/dragon_IMX250MZR_AoLP_value.jpg)|![](https://raw.githubusercontent.com/elerac/polanalyser/main/documents/AoLP_wheel_value.jpg)|
+|![](https://raw.githubusercontent.com/elerac/polanalyser/main/documents/dragon_IMX250MZR_AoLP_value.jpg)|![](https://github.com/elerac/polanalyser/blob/main/documents/AoLP_wheel_value_light.svg)|
 ```python
 img_AoLP_cmapped = pa.applyColorToAoLP(img_AoLP, value=img_DoLP)
 ```
