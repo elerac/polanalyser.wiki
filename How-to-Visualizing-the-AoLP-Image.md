@@ -3,8 +3,8 @@ When visualizing the AoLP image, it is often used to map them to the Hue of HSV 
 Polanalyser can visualize the AoLP image in three ways. The result of the visualization and the corresponding color maps are shown below. The color map corresponds to **AoLP for rotation angle** and **DoLP for radius**.
 
 Try it with Polanalyser:
-* [Visualizing the AoLP Image](https://github.com/elerac/polanalyser/blob/master/examples/visualize_AoLP.py)
-* [Create Color Map](https://github.com/elerac/polanalyser/blob/master/documents/create_AoLP_wheel.py)
+* [Visualizing the AoLP Image](https://github.com/elerac/polanalyser/blob/main/examples/calculate_stokes.py)
+* [Create Color Map](https://github.com/elerac/polanalyser/blob/main/documents/create_AoLP_wheel.py)
 
 ## AoLP(Hue)
 
